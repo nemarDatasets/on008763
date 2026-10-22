@@ -1,0 +1,34 @@
+{
+  "version": "2.0",
+  "dataset_id": "on008763",
+  "source": "openneuro",
+  "source_id": "ds008763",
+  "title": "A Resting-state EEG Dataset for Autism Related Traits (EEG Dataset-Autistic Traits)",
+  "authors": {
+    "Junyu Wu": {},
+    "Jiayi Shi": {},
+    "Rong Huang": {},
+    "Jingyang Yu": {},
+    "Tianze Wang": {},
+    "Yuting Zhang": {},
+    "Yutong Chen": {},
+    "Jing Meng": {}
+  },
+  "license": "CC0",
+  "dataset_type": "raw",
+  "related_identifiers": [
+    {
+      "identifier": "10.18112/openneuro.ds008763.v2.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsIdenticalTo"
+    }
+  ],
+  "pipeline_stage": "seeded",
+  "bids_version": "1.11.1",
+  "recording_modality": [
+    "eeg"
+  ],
+  "datatypes": [
+    "eeg"
+  ]
+}
