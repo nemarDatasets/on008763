@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Resting-state EEG Dataset for Autism Related Traits (EEG Dataset-Autistic Traits)",
+  "description": "Resting-state EEG recordings (eyes open and eyes closed) from 80 participants characterized by autistic traits on the Autism-Spectrum Quotient-10 (AQ-10). Participants form a High-AQ group (n = 41, AQ-10 ≥ 6) and a Low-AQ group (n = 39, AQ-10 ≤ 2). Individual AQ-10 scores and demographic information are included. Data were collected at Chongqing Normal University, China.",
+  "methods_description": "EEG was recorded with an ANT Neuro eego 64 amplifier and a 64-channel waveguard cap at a 500 Hz sampling rate, with impedances kept below 5 kΩ. Recordings were made during eyes-open and eyes-closed resting states.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -14,12 +16,24 @@
     "Yutong Chen": {},
     "Jing Meng": {}
   },
-  "related_identifiers": [
+  "keywords": [
     {
-      "identifier": "10.18112/openneuro.ds008763.v2.0.0",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
+      "term": "EEG"
     },
+    {
+      "term": "resting-state"
+    },
+    {
+      "term": "autistic traits"
+    },
+    {
+      "term": "Autism Spectrum Disorder"
+    },
+    {
+      "term": "Autism-Spectrum Quotient"
+    }
+  ],
+  "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on008763",
       "identifier_type": "URL",
@@ -29,13 +43,18 @@
       "identifier": "https://nemar.org/dataset/on008763",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds008763.v2.0.0",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
     }
   ],
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "8.49 GB (647 files)"
   ],
@@ -48,26 +67,5 @@
     ".tsv",
     ".yml"
   ],
-  "description": "Resting-state EEG recordings (eyes open and eyes closed) from 80 participants whose autistic traits were assessed with the Autism-Spectrum Quotient-10 (AQ-10). Participants were split into a High-AQ group (n = 41, AQ-10 ≥ 6) and a Low-AQ group (n = 39, AQ-10 ≤ 2). Individual AQ-10 scores and demographic information are included. Data were collected at Chongqing Normal University, China.",
-  "methods_description": "EEG was recorded with an ANT Neuro eego 64 amplifier and a 64-channel waveguard cap at a 500 Hz sampling frequency, with impedances kept below 5 kΩ. Recordings were made in eyes-open and eyes-closed resting-state conditions.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Autism Spectrum Disorder",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000067877"
-    },
-    {
-      "term": "autistic traits"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "Autism-Spectrum Quotient"
-    }
-  ],
-  "source_hash": "aa1084ab63539f5cb436a2a45dab0c40d3867b8ed7ec0000f4815a7c00326dd2"
+  "source_hash": "127589465e1cd82aa0d1b737cf2fb5c4c18e9d7db7a66c933aacda7a5a0af82c"
 }
