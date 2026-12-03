@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008763-blue)](https://doi.org/10.82901/nemar.on008763)
+
 # General information
 
 The dataset provides resting-state EEG data (eyes open, eyes closed) from
